@@ -7,12 +7,9 @@ class Solution(object):
         c=0
 
         def dfs(i,j):
-            if i<0 or j<0 or i>=n or j>=m:
-                return
-            if grid[i][j]=="0":
-                return
-            
-            grid[i][j]="0"
+            if i<0 or j<0 or i>=n or j>=m or grid[i][j]=='0':
+                return 
+            grid[i][j]='0'
 
             dfs(i+1,j)
             dfs(i-1,j)
@@ -21,7 +18,8 @@ class Solution(object):
 
         for i in range(n):
             for j in range(m):
-                if grid[i][j]=="1":
+                if grid[i][j]=='1':
                     c+=1
                     dfs(i,j)
         return c
+        
