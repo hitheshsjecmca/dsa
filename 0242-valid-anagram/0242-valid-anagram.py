@@ -1,19 +1,23 @@
 class Solution(object):
     def isAnagram(self, s, t):
-
         if len(s)!=len(t):
             return False
+        c={}
 
-        count={}
+        for x in s:
+            if x in c:
+                c[x]+=1
+            else:
+                c[x]=1
 
-        for ch in s:
-            count[ch]=count.get(ch,0)+1
-
-        for a in t:
-            if a not in count or count[a]==0:
-                return False
-            count[a]-=1
-
-        return True
-
+        for x in t:
+            if x in c:
+                c[x]-=1
+            else:
+                c[x]=-1
         
+        for x in c:
+            if c[x]!=0:
+                return False
+        
+        return True
