@@ -1,13 +1,12 @@
 class Solution(object):
     def twoSum(self, nums, target):
+        f={}
 
-        seen={}
+        for i,x in enumerate(nums):
+            t=target-x
 
-        for i in range(len(nums)):
-            dif=target-nums[i]
+            if t in f:
+                return [f[t],i]
 
-            if dif in seen:
-                return [seen[dif],i]
-            
-            seen[nums[i]]=i
+            f[x]=i
         
