@@ -1,17 +1,28 @@
 class Solution(object):
     def checkInclusion(self, s1, s2):
+        if len(s1)>len(s2):
+            return False
 
-        t=list(s1)
+        w={}
+        f={}
 
-        t.sort()
+        for i in range(len(s1)):
+            f[s1[i]]=f.get(s1[i],0)+1
 
-        for i in range(len(s2)-len(s1)+1):
-            cur=s2[i:i+len(s1)]
-            cur_l=list(cur)
+        k=len(s1)
+        l=0
 
-            cur_l.sort()
+        for i in range(len(s2)):
+            w[s2[i]]=w.get(s2[i],0)+1
 
-            if cur_l==t:
+            if i>=k:
+                w[s2[l]]-=1
+
+                if w[s2[l]]==0:
+                    del w[s2[l]]
+
+                l+=1
+
+            if w==f:
                 return True
-            
         return False
