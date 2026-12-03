@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/hitheshsjecmca/dsa/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/hitheshsjecmca/dsa/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/hitheshsjecmca/dsa/tree/master/0645-set-mismatch) |
+| [0695-max-area-of-island](https://github.com/hitheshsjecmca/dsa/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/hitheshsjecmca/dsa/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/hitheshsjecmca/dsa/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/hitheshsjecmca/dsa/tree/master/0733-flood-fill) |
@@ -382,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/hitheshsjecmca/dsa/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/hitheshsjecmca/dsa/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/hitheshsjecmca/dsa/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/hitheshsjecmca/dsa/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/hitheshsjecmca/dsa/tree/master/0733-flood-fill) |
 ## String Matching
 |  |
@@ -457,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/hitheshsjecmca/dsa/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/hitheshsjecmca/dsa/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/hitheshsjecmca/dsa/tree/master/0257-binary-tree-paths) |
+| [0695-max-area-of-island](https://github.com/hitheshsjecmca/dsa/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/hitheshsjecmca/dsa/tree/master/0733-flood-fill) |
 ## Breadth-First Search
 |  |
@@ -468,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/hitheshsjecmca/dsa/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/hitheshsjecmca/dsa/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/hitheshsjecmca/dsa/tree/master/0226-invert-binary-tree) |
+| [0695-max-area-of-island](https://github.com/hitheshsjecmca/dsa/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/hitheshsjecmca/dsa/tree/master/0733-flood-fill) |
 ## Binary Tree
 |  |
@@ -579,6 +583,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/hitheshsjecmca/dsa/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/hitheshsjecmca/dsa/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/hitheshsjecmca/dsa/tree/master/0695-max-area-of-island) |
 ## Quicksort
 |  |
 | ------- |
