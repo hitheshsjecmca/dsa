@@ -1,15 +1,15 @@
 class Solution(object):
     def eraseOverlapIntervals(self, intervals):
-        intervals.sort(key=lambda x:x[1])
 
-        rem=0
-        prevend=intervals[0][1]
+        intervals.sort()
 
-        for i in range(1,len(intervals)):
+        res=[]
+        c=0
 
-            if intervals[i][0]<prevend:
-                rem+=1
+        for i in intervals:
+            if not res or res[-1][1]<=i[0]:
+                res.append(i)
             else:
-                prevend=intervals[i][1]
-        return rem
-        
+                res[-1][1]=min(res[-1][1],i[1])
+                c+=1
+        return c
