@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/hitheshsjecmca/dsa/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/hitheshsjecmca/dsa/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/hitheshsjecmca/dsa/tree/master/0904-fruit-into-baskets) |
+| [0986-interval-list-intersections](https://github.com/hitheshsjecmca/dsa/tree/master/0986-interval-list-intersections) |
 | [0992-subarrays-with-k-different-integers](https://github.com/hitheshsjecmca/dsa/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/hitheshsjecmca/dsa/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/hitheshsjecmca/dsa/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/hitheshsjecmca/dsa/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/hitheshsjecmca/dsa/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/hitheshsjecmca/dsa/tree/master/0680-valid-palindrome-ii) |
+| [0986-interval-list-intersections](https://github.com/hitheshsjecmca/dsa/tree/master/0986-interval-list-intersections) |
 ## Math
 |  |
 | ------- |
@@ -634,4 +636,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/hitheshsjecmca/dsa/tree/master/0509-fibonacci-number) |
+## Sweep Line
+|  |
+| ------- |
+| [0986-interval-list-intersections](https://github.com/hitheshsjecmca/dsa/tree/master/0986-interval-list-intersections) |
 <!---LeetCode Topics End-->
