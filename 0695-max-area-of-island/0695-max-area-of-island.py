@@ -1,0 +1,33 @@
+class Solution(object):
+    def maxAreaOfIsland(self, grid):
+
+        row=len(grid)
+        cols=len(grid[0])
+
+
+        maximum=0
+
+        def dfs(r,c):
+            if r<0 or c<0 or r>=row or c>=cols or grid[r][c]==0:
+                return 0
+
+            grid[r][c]=0
+
+            area=1
+
+            area+=dfs(r+1,c)
+            area+=dfs(r-1,c)
+            area+=dfs(r,c+1)
+            area+=dfs(r,c-1)
+
+
+            return area
+
+        for r in range(row):
+            for c in range(cols):
+                if grid[r][c]==1:
+                    area=dfs(r,c)
+
+                    maximum=max(maximum,area)
+
+        return maximum        
