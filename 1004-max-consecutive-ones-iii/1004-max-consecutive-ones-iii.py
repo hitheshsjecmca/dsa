@@ -1,6 +1,8 @@
 class Solution(object):
     def longestOnes(self, nums, k):
-        mx=0
+
+        m=0
+
         l=0
         c=0
         for i in range(len(nums)):
@@ -10,6 +12,7 @@ class Solution(object):
                 if nums[l]==0:
                     c-=1
                 l+=1
-            mx=max(mx,i-l+1)
-        return mx
+            
+            m=max(i-l+1,m)
         
+        return m
