@@ -5,11 +5,30 @@
 #         self.next = next
 class Solution(object):
     def isPalindrome(self, head):
-        arr=[]
+        slow=head
+        fast=head
 
-        while head:
-            arr.append(head.val)
-            head=head.next
+        while fast and fast.next:
+            slow=slow.next
+            fast=fast.next.next
 
-        return arr==arr[::-1]
-        
+        prev=None
+        cur=slow
+
+        while cur:
+            nxtnode=cur.next
+            cur.next=prev
+            prev=cur
+            cur=nxtnode
+
+        left=head
+        right=prev
+
+        while right:
+            if left.val!=right.val:
+                return False
+
+            left=left.next
+            right=right.next
+
+        return True
