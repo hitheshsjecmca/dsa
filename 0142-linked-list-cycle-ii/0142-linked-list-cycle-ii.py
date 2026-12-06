@@ -6,6 +6,7 @@
 
 class Solution(object):
     def detectCycle(self, head):
+
         slow=head
         fast=head
 
@@ -15,10 +16,10 @@ class Solution(object):
 
             if slow==fast:
                 slow=head
-                index=0
+
                 while slow!=fast:
                     slow=slow.next
                     fast=fast.next
-                    index+=1
+
                 return slow
-        return None
+        
