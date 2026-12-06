@@ -5,11 +5,11 @@
 #         self.next = next
 class Solution(object):
     def isPalindrome(self, head):
-        a=[]
+        arr=[]
 
         while head:
-            a.append(head.val)
+            arr.append(head.val)
             head=head.next
 
-        return a==a[::-1]
+        return arr==arr[::-1]
         
