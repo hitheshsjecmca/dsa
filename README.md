@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/hitheshsjecmca/dsa/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/hitheshsjecmca/dsa/tree/master/0237-delete-node-in-a-linked-list) |
 | [0622-design-circular-queue](https://github.com/hitheshsjecmca/dsa/tree/master/0622-design-circular-queue) |
+| [0876-middle-of-the-linked-list](https://github.com/hitheshsjecmca/dsa/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/hitheshsjecmca/dsa/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Recursion
 |  |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/hitheshsjecmca/dsa/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/hitheshsjecmca/dsa/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/hitheshsjecmca/dsa/tree/master/0680-valid-palindrome-ii) |
+| [0876-middle-of-the-linked-list](https://github.com/hitheshsjecmca/dsa/tree/master/0876-middle-of-the-linked-list) |
 | [0986-interval-list-intersections](https://github.com/hitheshsjecmca/dsa/tree/master/0986-interval-list-intersections) |
 ## Math
 |  |
