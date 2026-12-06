@@ -1,13 +1,14 @@
 class Solution(object):
     def findPeakElement(self, nums):
-        l,r=0,len(nums)-1
+        l=0
+        r=len(nums)-1
 
         while l<r:
-            m=(l+r)//2
+            mid=(l+r)//2
 
-            if nums[m]>nums[m+1]:
-                r=m
+            if nums[mid]<nums[mid+1]:
+                l=mid+1
             else:
-                l=m+1
-        return r
+                r=mid
+        return l
         
