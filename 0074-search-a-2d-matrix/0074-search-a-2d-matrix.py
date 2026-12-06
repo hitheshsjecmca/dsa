@@ -1,23 +1,23 @@
 class Solution(object):
     def searchMatrix(self, matrix, target):
-        row=len(matrix)
+        rows=len(matrix)
         cols=len(matrix[0])
 
         l=0
-        ri=row * cols -1
-         
-        while l<=ri:
-            m=(l+ri)//2
+        r=rows*cols-1
 
-            r=m//cols
-            c=m%cols
+        while l<=r:
+            mid=(l+r)//2
 
-            value=matrix[r][c]
+            row=mid//cols
+            col=mid%cols
 
-            if value== target:
+            if matrix[row][col]==target:
                 return True
-            elif value < target:
-                l=m+1
+            elif matrix[row][col]<target:
+                l=mid+1
             else:
-                ri=m-1
+                r=mid-1
+
         return False
+        
