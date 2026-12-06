@@ -6,13 +6,13 @@
 
 class Solution(object):
     def hasCycle(self, head):
-        s=head
-        f=head
+        slow=head
+        fast=head
 
-        while f and f.next:
-            s=s.next
-            f=f.next.next
-            if s==f:
+        while fast and fast.next:
+            slow=slow.next
+            fast=fast.next.next
+
+            if slow==fast:
                 return True
         return False
-        
