@@ -14,7 +14,7 @@ class Solution(object):
         for i in range(n):
             fast=fast.next
         
-        while fast.next:
+        while fast and fast.next:
             slow=slow.next
             fast=fast.next
         slow.next=slow.next.next
