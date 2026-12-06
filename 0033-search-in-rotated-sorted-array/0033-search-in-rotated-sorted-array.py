@@ -1,24 +1,25 @@
 class Solution(object):
     def search(self, nums, target):
+
         l=0
         r=len(nums)-1
 
         while l<=r:
-            m=(l+r)//2
+            mid=(l+r)//2
 
-            if nums[m]==target:
-                return m
-
-            if nums[l]<=nums[m]:
-                if nums[l]<=target<nums[m]:
-                    r=m-1
-                else:
-                    l=m+1
+            if nums[mid]==target:
+                return mid
             
-            else:
-                if nums[m]<target<=nums[r]:
-                    l=m+1
+            if nums[l]<=nums[mid]:
+                if nums[l]<=target<nums[mid]:
+                    r=mid-1
                 else:
-                    r=r-1
+                    l=mid+1
+            else:
+                if nums[mid]<target<=nums[r]:
+                    l=mid+1
+                else:
+                    r=mid-1
+                
         return -1
         
